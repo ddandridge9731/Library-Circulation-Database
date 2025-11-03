@@ -1,0 +1,21 @@
+book_id,title,author_id,genre,published_year,isbn
+1,1984,1,Dystopian,1949,9780451524935
+2,To Kill a Mockingbird,2,Classic,1960,9780061120084
+3,Harry Potter and the Sorcerer’s Stone,3,Fantasy,1997,9780590353427
+4,The Great Gatsby,4,Classic,1925,9780743273565
+5,Pride and Prejudice,5,Romance,1813,9780141439518
+6,Animal Farm,1,Satire,1945,9780451526342
+7,Harry Potter and the Chamber of Secrets,3,Fantasy,1998,9780439064873
+8,Harry Potter and the Prisoner of Azkaban,3,Fantasy,1999,9780439136365
+9,Harry Potter and the Goblet of Fire,3,Fantasy,2000,9780439139601
+10,Go Set a Watchman,2,Drama,2015,9780062409850
+11,This Side of Paradise,4,Classic,1920,9780743247788
+12,Tender Is the Night,4,Classic,1934,9780684801544
+13,Emma,5,Romance,1815,9780141439587
+14,Sense and Sensibility,5,Romance,1811,9780141439662
+15,Down and Out in Paris and London,1,Memoir,1933,9780156262248
+16,Homage to Catalonia,1,Non-Fiction,1938,9780156421171
+17,Fantastic Beasts and Where to Find Them,3,Fantasy,2001,9780439321609
+18,The Beautiful and Damned,4,Classic,1922,9780743273566
+19,Mansfield Park,5,Romance,1814,9780141439804
+20,The Mockingbird Next Door,2,Biography,2014,9781594205194
